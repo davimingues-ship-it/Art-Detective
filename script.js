@@ -11,9 +11,9 @@ const rodadas = [
         explicacao: "Abaporu é uma obra de Tarsila do Amaral. Observe as proporções exageradas, as formas e as cores características.",
         imagens: [
             { arquivo: "images/abaporu-real.jpg", correta: true },
-            { arquivo: "images/abaporu-ai-1.png", correta: false },
-            { arquivo: "images/abaporu-ai-2.png", correta: false },
-            { arquivo: "images/abaporu-ai-3.png", correta: false }
+            { arquivo: "images/Abaporufake1.jpg", correta: false },
+            { arquivo: "images/abaporufake2.jpg", correta: false },
+            { arquivo: "images/Abaporufake3.jpg", correta: false }
         ]
     },
     {
@@ -32,10 +32,10 @@ const rodadas = [
         titulo: "Mona Lisa",
         explicacao: "A Mona Lisa é uma obra de Leonardo da Vinci. Observe o sorriso, as mãos e a paisagem ao fundo.",
         imagens: [
-            { arquivo: "images/monalisa-real.jpg", correta: true },
-            { arquivo: "images/monalisa-ai-1.png", correta: false },
-            { arquivo: "images/monalisa-ai-2.png", correta: false },
-            { arquivo: "images/monalisa-ai-3.png", correta: false }
+            { arquivo: "images/Monalisa.jpg", correta: true },
+            { arquivo: "images/Monalisafake1.jpg", correta: false },
+            { arquivo: "images/Monalisafake2.jpg", correta: false },
+            { arquivo: "images/Monalisafake3.jpeg", correta: false }
         ]
     },
     {
