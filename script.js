@@ -22,9 +22,9 @@ const rodadas = [
         explicacao: "O Grito é uma obra de Edvard Munch. Observe as pinceladas, o céu ondulado e a expressão da figura.",
         imagens: [
             { arquivo: "images/Ogritojpg", correta: true },
-            { arquivo: "images/grito-ai-1.png", correta: false },
-            { arquivo: "images/grito-ai-2.png", correta: false },
-            { arquivo: "images/grito-ai-3.png", correta: false }
+            { arquivo: "images/Ogritofake1.jpeg", correta: false },
+            { arquivo: "images/Ogritofake2.jpeg", correta: false },
+            { arquivo: "images/Ogritofake3.jpeg", correta: false }
         ]
     },
     {
