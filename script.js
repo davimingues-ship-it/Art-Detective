@@ -10,7 +10,7 @@ const rodadas = [
         titulo: "Abaporu",
         explicacao: "Abaporu é uma obra de Tarsila do Amaral. Observe as proporções exageradas, as formas e as cores características.",
         imagens: [
-            { arquivo: "images/abaporu-real.jpg", correta: true },
+            { arquivo: "images/Abaporu.jpg", correta: true },
             { arquivo: "images/Abaporufake1.jpg", correta: false },
             { arquivo: "images/abaporufake2.jpg", correta: false },
             { arquivo: "images/Abaporufake3.jpg", correta: false }
@@ -21,7 +21,7 @@ const rodadas = [
         titulo: "O Grito",
         explicacao: "O Grito é uma obra de Edvard Munch. Observe as pinceladas, o céu ondulado e a expressão da figura.",
         imagens: [
-            { arquivo: "images/Ogritojpg", correta: true },
+            { arquivo: "images/Ogrito.jpg", correta: true },
             { arquivo: "images/Ogritofake1.jpeg", correta: false },
             { arquivo: "images/Ogritofake2.jpeg", correta: false },
             { arquivo: "images/Ogritofake3.jpeg", correta: false }
@@ -43,10 +43,10 @@ const rodadas = [
         titulo: "A Criação de Adão",
         explicacao: "A Criação de Adão é um afresco de Michelangelo. Observe as mãos, a anatomia das figuras e os detalhes do cenário.",
         imagens: [
-            { arquivo: "images/criacao-real.jpg", correta: true },
-            { arquivo: "images/criacao-ai-1.png", correta: false },
-            { arquivo: "images/criacao-ai-2.png", correta: false },
-            { arquivo: "images/criacao-ai-3.png", correta: false }
+            { arquivo: "images/God.png", correta: true },
+            { arquivo: "images/ADA1F.jpg", correta: false },
+            { arquivo: "images/ADA2F.jpg", correta: false },
+            { arquivo: "images/ADA3F.jpg", correta: false }
         ]
     },
     {
@@ -54,10 +54,10 @@ const rodadas = [
         titulo: "O Filho do Homem",
         explicacao: "O Filho do Homem é uma obra de René Magritte. A maçã que cobre o rosto é um dos elementos mais conhecidos da pintura.",
         imagens: [
-            { arquivo: "images/filho-homem-real.jpg", correta: true },
-            { arquivo: "images/filho-homem-ai-1.png", correta: false },
-            { arquivo: "images/filho-homem-ai-2.png", correta: false },
-            { arquivo: "images/filho-homem-ai-3.png", correta: false }
+            { arquivo: "images/Filho.jpg", correta: true },
+            { arquivo: "images/FF1.jpg", correta: false },
+            { arquivo: "images/FF2.jpg", correta: false },
+            { arquivo: "images/FF3.jpg", correta: false }
         ]
     }
 ];
